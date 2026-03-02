@@ -108,9 +108,9 @@ body{
     text-align: center;
 }
 
-#reasonTo{
+.reasonTo{
     text-align: center;
-    color: rgb(30, 8, 85);
+    color: rgb(0, 0, 0);
 }
 .cardContainer{
     display: flex;
@@ -138,10 +138,8 @@ body{
     border: 2px ridge black;
 }
 footer{
-    border: 10px solid orange;
-    padding: 30px;
-    border-radius: 50px 50px 0px 0px;
-    
+    width: 100vw;
+    padding: 10px;
     background: black;
     color: gold;
 }
@@ -150,4 +148,59 @@ footer h4{
 }
 footer p{
     color: grey;
+}
+footer a{
+    color: gray;
+    text-decoration: none;
+}
+footer a:hover{
+    color: white;
+}
+
+.fIframe{
+    border-radius: 10px;
+}
+.me{
+    width: 90vw;
+    background-color: bisque;
+    padding:50px;
+    text-align: center;
+}
+.id{
+    color: orange;
+    text-align: center;
+    position: relative;
+    background-color: black;
+    padding: 10%;
+}
+.eternal{
+    text-align: center;
+}
+.cards{
+    color:black;
+    display: flex;
+    justify-content: space-around;
+    flex-direction: row;
+}
+.ecard{
+    text-decoration: none;
+    color:black; 
+    background-color: rgb(255, 255, 255);
+    margin: 20px;
+    padding: 10px;
+    height: 150px auto;
+    width: 130px;
+    border-radius: 20px;
+    box-shadow: 5px 5px 5px 0px black;
+}
+.ecard h3{
+
+    font-size: 16px;
+}
+
+.ecard img{
+    height: 50px;
+    width: 50px;
+    border-radius: 20%;
+    border: 2px ridge black;
 }
